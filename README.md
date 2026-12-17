@@ -2,6 +2,12 @@
 
 Terraform module aligned with HashiCorp Validated Designs (HVD) to deploy Boundary Enterprise Worker(s) on Amazon Web Services (AWS) using EC2 instances. This module is designed to work with the complimentary [Boundary Enterprise Controller HVD on AWS EC2](https://github.com/hashicorp/terraform-aws-boundary-enterprise-controller-hvd) module.
 
+<!-- ## Boundary Architecture
+
+This diagram shows a Boundary deployment with one worker and two sets of Boundary Workers, one for ingress and another for egress. This diagram is coming soon!
+
+![Boundary on AWS](./docs/images/boundary-diagram.png) -->
+
 ## Prerequisites
 
 ### General
@@ -36,7 +42,7 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 1. Create/configure/validate the applicable [prerequisites](#prerequisites).
 
-1. Nested within the [examples](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/examples/) directory are subdirectories that contain ready-made Terraform configurations of example scenarios for how to call and deploy this module. To get started, choose an example scenario. If you are not sure which example scenario to start with, then we recommend starting with the [ingress](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/examples/ingress) example.
+1. Nested within the [examples](examples/) directory are subdirectories that contain ready-made Terraform configurations of example scenarios for how to call and deploy this module. To get started, choose an example scenario. If you are not sure which example scenario to start with, then we recommend starting with the [ingress](examples/ingress) example.
 
 1. Copy all of the Terraform files from your example scenario of choice into a new destination directory to create your root Terraform configuration that will manage your Boundary deployment. If you are not sure where to create this new directory, it is common for us to see users create an `environments/` directory at the root of this repo, and then a subdirectory for each Boundary instance deployment, like so:
 
@@ -107,7 +113,7 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 1. Create/configure/validate the applicable [prerequisites](#prerequisites).
 
-1. Nested within the [examples](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/examples/) directory are subdirectories that contain ready-made Terraform configurations of example scenarios for how to call and deploy this module. To get started, choose an example scenario. If you are not sure which example scenario to start with, then we recommend starting with the [default](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/examples/default) example.
+1. Nested within the [examples](examples/) directory are subdirectories that contain ready-made Terraform configurations of example scenarios for how to call and deploy this module. To get started, choose an example scenario. If you are not sure which example scenario to start with, then we recommend starting with the [default](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/examples/default) example.
 
 1. Copy all of the Terraform files from your example scenario of choice into a new destination directory to create your root Terraform configuration that will manage your Boundary deployment. If you are not sure where to create this new directory, it is common for us to see users create an `environments/` directory at the root of this repo, and then a subdirectory for each Boundary instance deployment, like so:
 
@@ -180,9 +186,9 @@ Unless deploying a Boundary HCP Worker, you will require a Boundary Enterprise C
 
 Below are links to docs pages related to deployment customizations and day 2 operations of your Boundary Controller instance.
 
-- [Deployment Customizations](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/docs/deployment-customizations.md)
-- [Upgrading Boundary version](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/docs/boundary-version-upgrades.md)
-- [Updating/modifying Boundary configuration settings](https://github.com/hashicorp/terraform-aws-boundary-enterprise-worker-hvd/blob/main/docs/boundary-config-settings.md)
+- [Deployment Customizations](docs/deployment-customizations.md)
+- [Upgrading Boundary version](docs/boundary-version-upgrades.md)
+- [Updating/modifying Boundary configuration settings](docs/boundary-config-settings.md)
 
 
 ## Troubleshooting
